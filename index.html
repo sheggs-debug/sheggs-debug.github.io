@@ -3,51 +3,227 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Amber Lane Hair Studio (sample site)</title>
+  <title>Sheggs Debug by Nelson | Bots, websites and web apps</title>
+  <meta name="description" content="Sheggs Debug by Nelson: WhatsApp and Telegram bots, websites, small web apps and community management.">
+  <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="notice">
-    Sample site for a made-up salon. Built by <a href="../index.html" target="_top">Sheggs Debug</a>.
+  <div class="backdrop" aria-hidden="true">
+    <div class="spinner"></div>
   </div>
 
-  <header>
-    <span class="logo">Amber Lane</span>
-    <a href="#book" class="book-link">Book</a>
-  </header>
+  <div class="hero">
+    <header class="top">
+      <a href="#" class="name">
+        <img src="logo-mark.svg" alt="" width="36" height="36">
+        <span>Sheggs Debug <small>by Nelson</small></span>
+      </a>
+      <nav>
+        <a href="#work">Services</a>
+        <a href="#sample">Sample</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="https://wa.me/2347066237865" class="top-link">WhatsApp me</a>
+    </header>
 
-  <section class="hero">
-    <p class="small">Hair studio · Lagos</p>
-    <h1>Braids, wigs and silk presses done properly.</h1>
-    <p>Walk in or book your slot on WhatsApp. We'll tell you how long it takes before we start.</p>
-    <a href="#book" class="btn">Book on WhatsApp</a>
-  </section>
+    <section class="intro">
+      <img src="nelson.jpg" alt="Portrait of Nelson" class="portrait" width="480" height="480">
+      <div>
+        <p class="tag">Sheggs Debug</p>
+        <h1>Hi, I'm Nelson.</h1>
+        <p class="lead">
+          I build WhatsApp and Telegram bots, websites and small web apps for group
+          admins, businesses and crypto projects. I also run and moderate online communities.
+        </p>
+        <div class="buttons">
+          <a href="https://wa.me/2347066237865" class="btn btn-wa">Chat on WhatsApp</a>
+          <a href="https://t.me/magu_wire" class="btn btn-line">Message on Telegram</a>
+        </div>
+      </div>
+    </section>
+  </div>
 
-  <section>
-    <h2>Prices</h2>
-    <table class="prices">
-      <tr><td>Knotless braids (mid length)</td><td>₦18,000</td></tr>
-      <tr><td>Cornrows</td><td>₦6,000</td></tr>
-      <tr><td>Wig install</td><td>₦10,000</td></tr>
-      <tr><td>Silk press</td><td>₦8,500</td></tr>
-      <tr><td>Wash and treatment</td><td>₦5,000</td></tr>
-    </table>
-    <p class="note">Hair and extensions are not included unless we say so.</p>
-  </section>
+  <main>
+    <section id="work">
+      <h2>What I can do for you</h2>
 
-  <section>
-    <h2>Opening hours</h2>
-    <p>Monday to Saturday, 9am to 7pm<br>Sunday, 1pm to 6pm</p>
-  </section>
+      <div class="service service-bot">
+        <div>
+          <h3>Bots for WhatsApp, Telegram and more</h3>
+          <p>For groups that are getting too busy to manage by hand. A bot can:</p>
+          <ul>
+            <li>welcome new members and share the group rules</li>
+            <li>delete spam and links you don't allow</li>
+            <li>warn, mute or remove people who break the rules</li>
+            <li>post announcements and reminders when you want them</li>
+            <li>answer simple commands like <code>/rules</code> or <code>/schedule</code></li>
+          </ul>
+          <p>You tell me the rules of your group and I set the bot up to follow them.</p>
+        </div>
 
-  <section id="book" class="book">
-    <h2>Book your slot</h2>
-    <p>Send us the style you want and the day that works for you.</p>
-    <a href="#book" class="btn">Chat on WhatsApp</a>
-  </section>
+        <div class="chat" aria-label="Example of a group bot at work">
+          <p class="chat-title">Example group chat</p>
+          <p class="msg msg-bot">Welcome to the group, Tobi. Please read the rules in the description before you post.</p>
+          <p class="msg msg-user">anyone selling cheap data? join my channel t.me/...</p>
+          <p class="msg msg-bot">Link removed. Only admins can share links here. Warning 1 of 3.</p>
+          <p class="msg msg-bot">Reminder: the weekly match starts at 8pm.</p>
+        </div>
+      </div>
 
-  <footer>Amber Lane Hair Studio is not a real business.</footer>
+      <div class="service">
+        <h3>Websites and web apps</h3>
+        <p>I build:</p>
+        <ul class="kinds">
+          <li>Landing pages</li>
+          <li>Portfolios</li>
+          <li>Business sites</li>
+          <li>Online menus</li>
+          <li>Calculators</li>
+          <li>Quizzes</li>
+          <li>Dashboards</li>
+          <li>Small web apps</li>
+        </ul>
+        <p>A business site gives your customers everything they need in one place. It can include:</p>
+        <ul>
+          <li>what you sell or do, with your prices if you want them shown</li>
+          <li>a button that opens a chat with you on WhatsApp</li>
+          <li>your address, opening hours and social media links</li>
+          <li>photos of your work or products</li>
+        </ul>
+        <p>
+          Built to load fast and look right on a phone, since that's where most of
+          your customers will see it.
+        </p>
+      </div>
+
+      <div class="service">
+        <h3>Community management</h3>
+        <p>I can keep your group active and in order:</p>
+        <ul>
+          <li>welcoming new members and answering their questions</li>
+          <li>removing spam, scam messages and fake accounts</li>
+          <li>keeping announcements and pinned posts up to date</li>
+          <li>telling you what's going on in the group and what members are asking for</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sample">
+      <h2>A sample site</h2>
+      <p>
+        This is a site I made for a salon that doesn't exist, to show the kind of
+        page I build for small businesses. Scroll inside the phone or open it full size.
+      </p>
+      <div class="sample">
+        <div class="phone">
+          <iframe src="sample.html" title="Sample salon website" loading="lazy"></iframe>
+        </div>
+        <a href="sample.html" class="btn btn-line">Open the sample</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I've been moderating an online gaming community since 2025. In 2026 I was a
+        community admin for the $TYTAN and $LADYBUG token communities and project
+        manager for BabyBuff. Running busy groups is how I got into building bots:
+        I wanted tools that did the repetitive work so I could focus on the people.
+      </p>
+      <p>
+        I studied front-end and back-end web development at New Horizons in Lagos,
+        and I keep building and learning on my own. You can see my code on
+        <a href="https://github.com/sheggs-debug">GitHub</a>.
+      </p>
+    </section>
+
+    <section id="why">
+      <h2>Why work with me</h2>
+      <div class="reasons">
+        <div>
+          <h3>I've run real groups</h3>
+          <p>I know what admins deal with every day, because I've been one.</p>
+        </div>
+        <div>
+          <h3>You check it first</h3>
+          <p>Nothing goes live until you've seen it and you're happy with it.</p>
+        </div>
+        <div>
+          <h3>Made for phones</h3>
+          <p>Your members and customers are on their phones, so I build for that first.</p>
+        </div>
+        <div>
+          <h3>Easy to reach</h3>
+          <p>Message me on WhatsApp or Telegram and talk to me directly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="steps">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Message me</strong> and tell me what you need.</li>
+        <li><strong>I send you a plan</strong> and what it will cost.</li>
+        <li><strong>I build it</strong> and you check everything before it goes live.</li>
+        <li><strong>It goes live</strong> and I show you how to use it.</li>
+      </ol>
+    </section>
+
+    <section id="faq">
+      <h2>Questions people ask</h2>
+
+      <details>
+        <summary>How long does it take?</summary>
+        <p>
+          It depends on what you need. A landing page or a group bot is quicker than
+          a dashboard or a web app. I'll tell you how long before I start.
+        </p>
+      </details>
+
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>
+          Every job is different. Send me the details on WhatsApp and I'll give you a
+          price. We agree on the price and how you'll pay before I start any work.
+        </p>
+      </details>
+
+      <details>
+        <summary>What do you need from me?</summary>
+        <p>
+          For a website: your business name, logo if you have one, photos, prices and
+          contact details. For a bot: your group rules and what you want it to do.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I ask for changes?</summary>
+        <p>
+          Yes. You see everything before it goes live, so tell me what you'd like
+          changed and I'll sort it out.
+        </p>
+      </details>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Have a group or business that needs help?</h2>
+      <p>Message me and tell me about it. WhatsApp is the fastest way to reach me.</p>
+      <ul class="contact-list">
+        <li><span>WhatsApp</span> <a href="https://wa.me/2347066237865">0706 623 7865</a></li>
+        <li><span>Telegram</span> <a href="https://t.me/magu_wire">@magu_wire</a></li>
+        <li><span>GitHub</span> <a href="https://github.com/sheggs-debug">sheggs-debug</a></li>
+      </ul>
+      <a href="https://wa.me/2347066237865" class="btn btn-wa">Chat on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sheggs Debug by Nelson</p>
+  </footer>
 
 </body>
 </html>
